@@ -1,0 +1,120 @@
+@media screen and (max-width: 1024px) {
+  .container {
+    padding: 10px;
+  }
+
+
+  .navbar {
+    width: 70px; 
+  }
+
+  .sidebar .logo-text,
+  .sidebar .item-text,
+  .sidebar .section-title,
+  .sidebar .quick-actions-section .item-text {
+    display: none; 
+  }
+
+  .sidebar .nav-item, 
+  .sidebar .action-item {
+    justify-content: center;
+    padding: 12px 0;
+  }
+
+  .main {
+    width: calc(100% - 70px);
+    padding: 15px;
+  }
+
+
+  .grid-area {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+
+  .Current, .income, .expenses {
+    width: 100%;
+  }
+
+
+  .invoices-grid {
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 10px;
+  }
+}
+
+
+@media screen and (max-width: 768px) {
+
+  .navbar {
+    display: none;
+  }
+
+  .main {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .header_owner {
+    width: 100%;
+    justify-content: space-between;
+    flex-direction: row-reverse; 
+  }
+
+
+  .table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  table {
+    min-width: 600px; 
+  }
+
+
+  .main-card-head {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+
+  .cards-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .payment-card-wrapper {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+
+@media screen and (max-width: 480px) {
+  .Current h2, .income h2, .expenses h2 {
+    font-size: 24px;
+  }
+
+  .header_title h1 {
+    font-size: 20px;
+  }
+
+  .activities-itme1, .activities-itme2 {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .invoices-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
